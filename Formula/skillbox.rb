@@ -14,7 +14,12 @@ class Skillbox < Formula
   end
 
   def install
-    binary = buildpath/"skillbox-aarch64-apple-darwin/skillbox"
+    binary = if (buildpath/"skillbox").exist?
+      buildpath/"skillbox"
+    else
+      buildpath/"skillbox-aarch64-apple-darwin/skillbox"
+    end
+
     if binary.exist?
       bin.install binary
     else
