@@ -1,8 +1,8 @@
 class Rr < Formula
   desc "Zero-dependency build system for composable HTML documents"
   homepage "https://rr.hasanshoaib.com"
-  url "https://github.com/hhushhas/rr/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "2166c040d51d0d3bef351dfb2f76570f5542c66302dc6b6fe796dbdba7c06fbe"
+  url "https://github.com/hhushhas/rr/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "acf78051ff1ccfee588c72477c5d77448f2c91807dd60763ee4d4a8962762a85"
   license "MIT"
 
   depends_on "node"
