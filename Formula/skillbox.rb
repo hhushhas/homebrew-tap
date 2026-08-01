@@ -4,11 +4,11 @@ class Skillbox < Formula
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/hhushhas/skillbox/releases/download/v0.3.0/skillbox-0.3.0-aarch64-apple-darwin.tar.gz"
-    sha256 "2553a4475c480828bc0b1fa1f964593b6c315fec55a09410ef0b38e8956f315a"
+    url "https://github.com/hhushhas/skillbox/releases/download/v0.4.0/skillbox-0.4.0-aarch64-apple-darwin.tar.gz"
+    sha256 "9d8d7d3f74d1c271d91d32f72990b730b93be769a8149c17c6650be308805223"
   else
-    url "https://github.com/hhushhas/skillbox/archive/refs/tags/v0.3.0.tar.gz"
-    sha256 "24ee17b9335066d9fc3b9b0548d5b4adbc4a85480671b0542ae5c53176542d00"
+    url "https://github.com/hhushhas/skillbox/archive/refs/tags/v0.4.0.tar.gz"
+    sha256 "bf57bba19062ddbd31a3d538ea36d789bafc90d6bc5024df2e32d7718fa4b98b"
 
     depends_on "rust" => :build
   end
